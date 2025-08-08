@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>  
+<script type="text/javascript">
+    // Display the popup alert
+    alert("The predicted outcome is: {{prediction}}");
+
+    // Function to redirect to index.html after the alert is closed
+    function redirectToIndex() {
+        window.location.href = "/";  // Redirect to index.html
+    }
+
+    // Add event listener to redirect to index.html after the alert is closed
+    window.addEventListener("focus", redirectToIndex);
+</script>  
+</body>
+</html>
